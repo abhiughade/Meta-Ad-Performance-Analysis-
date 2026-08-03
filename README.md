@@ -1,5 +1,4 @@
 # Meta-Ad-Performance-Analysis-
-# Meta Ad Performance Dashboard
 
 ## Overview
 - Built an interactive **Power BI dashboard** to analyze Meta (Facebook) ad campaign performance.
